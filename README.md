@@ -4,7 +4,7 @@
 
 ### A living Korean War for IL-2 Sturmovik: Korea
 
-![Version](https://img.shields.io/badge/version-0.8%20Public%20Beta-c9a227)
+![Version](https://img.shields.io/badge/version-0.9%20Public%20Beta-c9a227)
 ![Platform](https://img.shields.io/badge/platform-Windows%2064--bit-1f3a68)
 ![Game](https://img.shields.io/badge/IL--2%20Sturmovik-Korea-2f4a3a)
 ![Language](https://img.shields.io/badge/interface-English-555555)
